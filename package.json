@@ -1,0 +1,30 @@
+{
+  "name": "erik-symphony-of-destruction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Erik's Symphony of Destruction — A retro 2D arcade thrash metal fighting game",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "assets:process": "python scripts/process_assets.py",
+    "sfx:generate": "node scripts/generate_sfx.mjs",
+    "announcer:generate": "node scripts/generate_announcer.mjs"
+  },
+  "dependencies": {
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "@types/node": "^22.13.10",
+    "jsdom": "^26.0.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.1",
+    "vitest": "^3.0.8"
+  }
+}

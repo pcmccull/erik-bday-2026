@@ -1,0 +1,8 @@
+node_modules/
+dist/
+raw_assets/
+test-results/
+playwright-report/
+.DS_Store
+.env
+.env.local
